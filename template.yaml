@@ -79,7 +79,7 @@ Resources:
   PollyFunction:
     Type: AWS::Serverless::Function
     Properties:
-      FunctionName: tts-polly-diyad
+      FunctionName: tts-polly-diya
       Handler: index.handler
       CodeUri: polly_lambda/
       Role: !GetAtt PollyFunctionRole.Arn
